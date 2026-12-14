@@ -18,3 +18,15 @@ Context Diagram, 9-Process Data Flow Diagram (DFD) with Data Stores, and a norma
 2. Wireframing & UML / ER / DFD Diagramming
 3. MySQL (Backend Relational Database) & Windows 2016 (Target Server OS)
 4. HIPAA, State/Federal PII/PHI Compliance, & TPA Insurance workflows
+
+
+## Hospital Management System (HMS) Modernization
+
+### Challenge: 
+Operating across 3 major US campuses (Rochester, Jacksonville, and Scottsdale), The Mayo Clinic relied on paper medical records, handwritten prescriptions, manual inter-site file sharing, and unmonitored bed, lab, and blood-bank tracking. This created prescription-error risk, duplicate and delayed billing, overtime costs, and slow patient coordination. As the Business Analyst, I was tasked with specifying a unified, HIPAA-compliant Hospital Management System across all clinical and administrative workflows.
+
+### Action: 
+Using an XMind Fishbone Diagram across six dimensions (Facilities, Patients, Staff, Management, Environment, and Billing), BACCM, and a Stakeholder Onion Diagram covering Doctors, Nurses, Admin Staff, and Senior Management, I isolated key operational bottlenecks. I engineered a 7-lane Swimlane workflow (Patient through Billing), an OPD/IPD Admission Flowchart with HIPAA disclosures, a UML Use Case model, a Context Diagram, a 9-process Data Flow Diagram, and a normalized 9-entity ER Diagram. I also authored 26 functional requirements—including 6-hour bed-occupancy updates, 1-day SMS/Email reminders, TPA insurance billing, and 6 executive reports—paired with MySQL/Windows 2016 NFRs (1s response time, 500 concurrent users) and 5 interactive screen wireframes.
+
+### Result: 
+I delivered a cohesive 19-page systems and BA blueprint connecting registration, diagnostics, pharmacy, bed management, and insurance billing into one real-time platform—giving engineering and clinical leadership a verifiable path to eliminate paper errors and speed multi-site patient care.
